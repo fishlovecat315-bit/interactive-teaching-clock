@@ -1,0 +1,106 @@
+{
+  "common": {
+    "appName": "Interactive Teaching Clock",
+    "reset": "Reset",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "next": "Next",
+    "fullscreen": "Fullscreen",
+    "exitFullscreen": "Exit Fullscreen",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "modes": {
+    "time": "Time Mode",
+    "angle": "Angle Mode",
+    "fraction": "Fraction Mode",
+    "quiz": "Quiz Mode",
+    "stopwatch": "Stopwatch",
+    "none": "No Mode"
+  },
+  "time": {
+    "hours": "{count} hour(s)",
+    "minutes": "{count} minute(s)",
+    "seconds": "{count} second(s)",
+    "am": "AM",
+    "pm": "PM",
+    "elapsed": "Elapsed Time",
+    "setStart": "Set Start Time",
+    "elapsedResult": "Elapsed: {hours}h {minutes}m"
+  },
+  "quiz": {
+    "prompt_read_to_set": "Set the clock to {time}",
+    "prompt_see_to_read": "What time does the clock show?",
+    "correct": "Correct!",
+    "tryAgain": "Try again",
+    "hint": "Hint: The answer is {time}",
+    "score": "Score: {correct}/{total}",
+    "accuracy": "Accuracy: {percent}%",
+    "difficulty": {
+      "hour": "On the hour",
+      "fiveMinutes": "5 minutes",
+      "any": "Any time"
+    },
+    "difficultyLabel": "Difficulty"
+  },
+  "style": {
+    "themes": {
+      "classic": "Classic Classroom",
+      "monochrome": "Black & White",
+      "dark": "Dark Mode",
+      "rainbow": "Rainbow Kids",
+      "chalkboard": "Chalkboard",
+      "highcontrast": "High Contrast"
+    },
+    "hourHand": "Hour Hand",
+    "minuteHand": "Minute Hand",
+    "secondHand": "Second Hand",
+    "dialBackground": "Dial Background",
+    "outerRing": "Outer Ring",
+    "numbers": "Numbers Color",
+    "showNumbers": "Show Numbers",
+    "tickWeight": "Tick Weight",
+    "thin": "Thin",
+    "thick": "Thick",
+    "hourFormat": "Time Format",
+    "format12": "12-hour",
+    "format24": "24-hour",
+    "showDigital": "Show Digital Clock"
+  },
+  "stopwatch": {
+    "elapsed": "Elapsed",
+    "remaining": "Remaining",
+    "target": "Target (minutes)",
+    "finished": "Time's up!",
+    "mode": {
+      "stopwatch": "Stopwatch",
+      "countdown": "Countdown"
+    }
+  },
+  "angle": {
+    "fromTwelve": "From 12 o'clock",
+    "between": "Between hands",
+    "degrees": "{value}°"
+  },
+  "fraction": {
+    "raw": "Unsimplified",
+    "simplified": "Simplified",
+    "mixed": "Mixed Number",
+    "percent": "Percentage"
+  },
+  "controls": {
+    "realtime": "Real Time",
+    "autoplay": "Auto Play",
+    "snap": "Snap to Minute",
+    "randomize": "Randomize",
+    "controls": "Controls"
+  },
+  "errors": {
+    "realtimeFailed": "Failed to get system time, switched to manual mode",
+    "fullscreenNotSupported": "Your browser does not support fullscreen. Please use browser zoom."
+  }
+}
